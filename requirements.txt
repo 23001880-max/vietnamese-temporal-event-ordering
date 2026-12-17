@@ -1,0 +1,18 @@
+# Pipeline dữ liệu (data_pipeline/)
+pandas
+requests
+underthesea
+
+# PhoBERT Pairwise (phobert_pairwise/) - chạy trên Kaggle GPU
+torch
+transformers
+numpy
+scipy
+scikit-learn
+matplotlib
+seaborn
+tqdm
+
+# LLM zero-shot (llm_baselines/) - chạy trên Kaggle GPU T4
+bitsandbytes
+kagglehub

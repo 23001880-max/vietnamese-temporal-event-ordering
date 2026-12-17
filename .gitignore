@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# File trung gian do data_pipeline sinh ra khi chạy lại
+wiki_people_urls.txt
+wiki_people_urls.csv
+wikidata_cache.json
+result.csv
+du_lieu.csv
+data_cleaned_*.csv
+!data/data_cleaned_final.csv
+merged_unique_people.csv
+
+# Hệ điều hành / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Video thuyết trình không đưa lên repo
+*.mp4
