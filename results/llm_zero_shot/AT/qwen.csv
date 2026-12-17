@@ -1,0 +1,2 @@
+﻿model,model_name,Val_Tau,Val_Spearman,Exact_Match_Pct,Acc_Short_Events,Acc_Long_Events,Ratio_Long_vs_Short
+qwen2_5_14b_instruct,Qwen2.5-14B-Instruct-4bit,0.557965287,0.629869358,11.30434783,83.62193362,75.18055086,0.899053007

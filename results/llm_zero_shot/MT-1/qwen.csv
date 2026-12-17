@@ -1,0 +1,2 @@
+﻿model,Val_Tau,Val_Spearman,Exact_Match_Pct,Acc_Short_Events,Acc_Long_Events,Ratio_Long_vs_Short
+qwen2_5_14b_instruct,0.4721020525368352,0.5504629428542472,3.0434782608695654,73.43537414965986,73.67935883560884,1.0033224408369152

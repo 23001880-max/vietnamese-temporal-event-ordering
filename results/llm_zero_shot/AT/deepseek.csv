@@ -1,0 +1,2 @@
+﻿Model,Val_Tau,Val_Spearman,Exact_Match_Pct,Acc_Short_Events,Acc_Long_Events,Ratio_Long_vs_Short
+DeepSeek-R1-Distill-Qwen-7B,0.646977612,0.675430041,26.95652174,94.65986395,76.96282537,0.813046017
